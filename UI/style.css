@@ -162,7 +162,6 @@ gap: 32;
    {
      background-color: gray;
      }
-     note-heading
 
 .note-heading{
   max-width:1360px;
@@ -307,12 +306,15 @@ font-size: 16px;
 footer{
   margin-top:120px;
   background-color: rgba(0, 25, 49, 1);
-  padding: 60px 120px;
+  padding:120px;
   color: #fff;
+  width: 100%;
+  max-width: 1600px;
+ margin: 37px auto;
 }
 
 footer .footer-container{
-  width: 100%;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -321,6 +323,9 @@ footer .footer-container{
 footer .logo img{
   width: 139px;
   height: auto;
+  width: 100%;
+  max-width: 1600px;
+  margin: 37px auto;
 }
 
 footer .social{
@@ -346,6 +351,21 @@ footer .icons img{
   border-radius: 50%;
   padding: 5px;
 }
+.line { 
+width: 1360px;
+height: 1px;
+background-color: rgba(250, 250, 250, 1); 
+border: none;
+margin: 0 auto ;
+padding-right: 120px;
+   } 
+.text{
+  color: rgba(250, 250, 250, 1);
+  font-size: 16px;
+  text-align: right;
+  padding-top: 16px;
+  padding-bottom: 30px;
+       }
 
 
 
